@@ -1,0 +1,210 @@
+- generic [ref=f1e9]:
+  - complementary [ref=f1e10]:
+    - generic [ref=f1e17]:
+      - strong [ref=f1e18]: Budget Desk
+      - generic [ref=f1e19]: Personal finance
+    - navigation "Primary navigation" [ref=f1e20]:
+      - button "Overview" [ref=f1e21] [cursor=pointer]
+      - button "Expenses 4" [ref=f1e760] [cursor=pointer]:
+        - generic [ref=f1e31]: Expenses
+        - generic [ref=f1e32]: "4"
+      - button "Budget plan" [ref=f1e33] [cursor=pointer]
+    - generic [ref=f1e36]:
+      - generic [ref=f1e37]: Data
+      - button "Export JSON" [ref=f1e38] [cursor=pointer]
+      - button "Import JSON" [ref=f1e42] [cursor=pointer]
+      - button "Restore mock data" [ref=f1e46] [cursor=pointer]
+    - generic [ref=f1e53]:
+      - strong [ref=f1e54]: Saved locally
+      - generic [ref=f1e55]: 51 expense records
+  - main [ref=f1e56]:
+    - generic [ref=f1e57]:
+      - generic [ref=f1e58]:
+        - generic [ref=f1e59]: Reporting month
+        - combobox "Reporting month" [ref=f1e61] [cursor=pointer]:
+          - option "August 2026" [selected]
+          - option "April 2026"
+          - option "March 2026"
+          - option "February 2026"
+          - option "January 2026"
+          - option "December 2025"
+          - option "November 2025"
+          - option "October 2025"
+          - option "September 2025"
+          - option "August 2025"
+          - option "July 2025"
+          - option "June 2025"
+          - option "May 2025"
+      - generic [ref=f1e62]:
+        - button "New month" [ref=f1e63] [cursor=pointer]
+        - button "Add expense" [ref=f1e67] [cursor=pointer]
+    - generic [ref=f1e70]:
+      - generic [ref=f1e761]:
+        - generic [ref=f1e762]:
+          - paragraph [ref=f1e763]: August 2026
+          - heading "Monthly overview" [level=1] [ref=f1e764]
+        - generic [ref=f1e765]: On balance
+      - region "Monthly totals" [ref=f1e768]:
+        - article [ref=f1e769]:
+          - generic [ref=f1e774]:
+            - paragraph [ref=f1e775]: Available income
+            - strong [ref=f1e776]: ₦700,000
+        - article [ref=f1e777]:
+          - generic [ref=f1e781]:
+            - paragraph [ref=f1e782]: Paid spending
+            - strong [ref=f1e783]: ₦490,500
+        - article [ref=f1e784]:
+          - generic [ref=f1e790]:
+            - paragraph [ref=f1e791]: Cash balance
+            - strong [ref=f1e792]: ₦209,500
+        - article [ref=f1e793]:
+          - generic [ref=f1e797]:
+            - paragraph [ref=f1e798]: Pending
+            - strong [ref=f1e799]: ₦0
+      - generic [ref=f1e800]:
+        - generic [ref=f1e801]:
+          - generic [ref=f1e802]:
+            - generic [ref=f1e803]:
+              - heading "Category balances" [level=2] [ref=f1e804]
+              - paragraph [ref=f1e805]: Paid items reduce their matching category.
+            - button "Edit budget" [ref=f1e806] [cursor=pointer]
+          - generic [ref=f1e807]:
+            - generic [ref=f1e808]:
+              - generic [ref=f1e810]:
+                - generic [ref=f1e811]:
+                  - strong [ref=f1e812]: Essentials
+                  - generic [ref=f1e813]: "-₦500 left"
+                - generic "Essentials 100 percent used" [ref=f1e814]
+                - generic [ref=f1e816]:
+                  - generic [ref=f1e817]: ₦420,500 paid
+                  - generic [ref=f1e818]: ₦420,000 budget
+              - button "Add Essentials expense" [ref=f1e819] [cursor=pointer]
+            - generic [ref=f1e821]:
+              - generic [ref=f1e823]:
+                - generic [ref=f1e824]:
+                  - strong [ref=f1e825]: Financial Freedom
+                  - generic [ref=f1e826]: ₦105,000 left
+                - generic "Financial Freedom 0 percent used" [ref=f1e827]
+                - generic [ref=f1e828]:
+                  - generic [ref=f1e829]: ₦0 paid
+                  - generic [ref=f1e830]: ₦105,000 budget
+              - button "Add Financial Freedom expense" [ref=f1e831] [cursor=pointer]
+            - generic [ref=f1e833]:
+              - generic [ref=f1e835]:
+                - generic [ref=f1e836]:
+                  - strong [ref=f1e837]: Emergency Fund
+                  - generic [ref=f1e838]: ₦35,000 left
+                - generic "Emergency Fund 0 percent used" [ref=f1e839]
+                - generic [ref=f1e840]:
+                  - generic [ref=f1e841]: ₦0 paid
+                  - generic [ref=f1e842]: ₦35,000 budget
+              - button "Add Emergency Fund expense" [ref=f1e843] [cursor=pointer]
+            - generic [ref=f1e845]:
+              - generic [ref=f1e847]:
+                - generic [ref=f1e848]:
+                  - strong [ref=f1e849]: Well-being & Growth
+                  - generic [ref=f1e850]: ₦15,000 left
+                - generic "Well-being & Growth 57 percent used" [ref=f1e851]
+                - generic [ref=f1e853]:
+                  - generic [ref=f1e854]: ₦20,000 paid
+                  - generic [ref=f1e855]: ₦35,000 budget
+              - button "Add Well-being & Growth expense" [ref=f1e856] [cursor=pointer]
+            - generic [ref=f1e858]:
+              - generic [ref=f1e860]:
+                - generic [ref=f1e861]:
+                  - strong [ref=f1e862]: Play & Enjoyment
+                  - generic [ref=f1e863]: ₦40,000 left
+                - generic "Play & Enjoyment 43 percent used" [ref=f1e864]
+                - generic [ref=f1e866]:
+                  - generic [ref=f1e867]: ₦30,000 paid
+                  - generic [ref=f1e868]: ₦70,000 budget
+              - button "Add Play & Enjoyment expense" [ref=f1e869] [cursor=pointer]
+            - generic [ref=f1e871]:
+              - generic [ref=f1e873]:
+                - generic [ref=f1e874]:
+                  - strong [ref=f1e875]: Giving
+                  - generic [ref=f1e876]: ₦15,000 left
+                - generic "Giving 57 percent used" [ref=f1e877]
+                - generic [ref=f1e879]:
+                  - generic [ref=f1e880]: ₦20,000 paid
+                  - generic [ref=f1e881]: ₦35,000 budget
+              - button "Add Giving expense" [ref=f1e882] [cursor=pointer]
+        - generic [ref=f1e884]:
+          - generic [ref=f1e886]:
+            - heading "Six-month trend" [level=2] [ref=f1e887]
+            - paragraph [ref=f1e888]: Income compared with paid spending.
+          - generic "Six month income and spending chart" [ref=f1e889]:
+            - generic [ref=f1e890]:
+              - generic [ref=f1e891]:
+                - generic "Income ₦970,000" [ref=f1e892]
+                - generic "Paid ₦276,000" [ref=f1e893]
+              - generic [ref=f1e894]: Dec 25
+            - generic [ref=f1e895]:
+              - generic [ref=f1e896]:
+                - generic "Income ₦396,000" [ref=f1e897]
+                - generic "Paid ₦299,500" [ref=f1e898]
+              - generic [ref=f1e899]: Jan 26
+            - generic [ref=f1e900]:
+              - generic [ref=f1e901]:
+                - generic "Income ₦600,000" [ref=f1e902]
+                - generic "Paid ₦366,000" [ref=f1e903]
+              - generic [ref=f1e904]: Feb 26
+            - generic [ref=f1e905]:
+              - generic [ref=f1e906]:
+                - generic "Income ₦1,100,000" [ref=f1e907]
+                - generic "Paid ₦426,000" [ref=f1e908]
+              - generic [ref=f1e909]: Mar 26
+            - generic [ref=f1e910]:
+              - generic [ref=f1e911]:
+                - generic "Income ₦650,000" [ref=f1e912]
+                - generic "Paid ₦548,000" [ref=f1e913]
+              - generic [ref=f1e914]: Apr 26
+            - generic [ref=f1e915]:
+              - generic [ref=f1e916]:
+                - generic "Income ₦700,000" [ref=f1e917]
+                - generic "Paid ₦490,500" [ref=f1e918]
+              - generic [ref=f1e919]: Aug 26
+          - generic [ref=f1e920]:
+            - generic [ref=f1e921]: Income
+            - generic [ref=f1e923]: Paid spending
+          - generic [ref=f1e925]:
+            - generic [ref=f1e926]: Budgeted
+            - strong [ref=f1e927]: ₦700,000
+            - generic [ref=f1e928]: Unallocated
+            - strong [ref=f1e929]: ₦0
+      - generic [ref=f1e930]:
+        - generic [ref=f1e931]:
+          - generic [ref=f1e932]:
+            - heading "Recent expenses" [level=2] [ref=f1e933]
+            - paragraph [ref=f1e934]: 4 entries this month.
+          - button "View all" [ref=f1e935] [cursor=pointer]
+        - generic [ref=f1e936]:
+          - button "Aug 1 Imported monthly total Giving Paid ₦20,000" [ref=f1e937] [cursor=pointer]:
+            - generic [ref=f1e938]: Aug 1
+            - generic [ref=f1e940]:
+              - strong [ref=f1e941]: Imported monthly total
+              - generic [ref=f1e942]: Giving
+            - generic [ref=f1e943]: Paid
+            - strong [ref=f1e944]: ₦20,000
+          - button "Aug 1 Imported monthly total Play & Enjoyment Paid ₦30,000" [ref=f1e945] [cursor=pointer]:
+            - generic [ref=f1e946]: Aug 1
+            - generic [ref=f1e948]:
+              - strong [ref=f1e949]: Imported monthly total
+              - generic [ref=f1e950]: Play & Enjoyment
+            - generic [ref=f1e951]: Paid
+            - strong [ref=f1e952]: ₦30,000
+          - button "Aug 1 Imported monthly total Well-being & Growth Paid ₦20,000" [ref=f1e953] [cursor=pointer]:
+            - generic [ref=f1e954]: Aug 1
+            - generic [ref=f1e956]:
+              - strong [ref=f1e957]: Imported monthly total
+              - generic [ref=f1e958]: Well-being & Growth
+            - generic [ref=f1e959]: Paid
+            - strong [ref=f1e960]: ₦20,000
+          - button "Aug 1 Imported monthly total Essentials Paid ₦420,500" [ref=f1e961] [cursor=pointer]:
+            - generic [ref=f1e962]: Aug 1
+            - generic [ref=f1e964]:
+              - strong [ref=f1e965]: Imported monthly total
+              - generic [ref=f1e966]: Essentials
+            - generic [ref=f1e967]: Paid
+            - strong [ref=f1e968]: ₦420,500
+  - status [ref=f1e969]: Mock data restored.

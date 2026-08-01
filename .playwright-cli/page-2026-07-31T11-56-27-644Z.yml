@@ -1,0 +1,99 @@
+- main [ref=f1e56]:
+  - generic [ref=f1e57]:
+    - strong [ref=f1e977]: Budget Desk
+    - combobox "Reporting month" [ref=f1e61] [cursor=pointer]:
+      - option "August 2026" [selected]
+      - option "April 2026"
+      - option "March 2026"
+      - option "February 2026"
+      - option "January 2026"
+      - option "December 2025"
+      - option "November 2025"
+      - option "October 2025"
+      - option "September 2025"
+      - option "August 2025"
+      - option "July 2025"
+      - option "June 2025"
+      - option "May 2025"
+    - generic [ref=f1e62]:
+      - button [ref=f1e978] [cursor=pointer]
+      - button [ref=f1e979] [cursor=pointer]
+  - navigation "Mobile navigation" [ref=f1e980]:
+    - button "Overview" [ref=f1e981] [cursor=pointer]
+    - button "Expenses" [active] [ref=f1e987] [cursor=pointer]
+    - button "Budget" [ref=f1e990] [cursor=pointer]
+  - generic [ref=f1e70]:
+    - generic [ref=f1e996]:
+      - generic [ref=f1e997]:
+        - paragraph [ref=f1e998]: August 2026
+        - heading "Expense ledger" [level=1] [ref=f1e999]
+      - generic [ref=f1e1000]: ₦490,500 paid
+    - generic [ref=f1e1001]:
+      - textbox "Search expenses" [ref=f1e1006]:
+        - /placeholder: Search items or methods
+      - generic "Expense status filter" [ref=f1e1007]:
+        - button "All" [ref=f1e1008] [cursor=pointer]
+        - button "Paid" [ref=f1e1009] [cursor=pointer]
+        - button "Pending" [ref=f1e1010] [cursor=pointer]
+      - combobox "Filter by category" [ref=f1e1012] [cursor=pointer]:
+        - option "All categories" [selected]
+        - option "Essentials"
+        - option "Financial Freedom"
+        - option "Emergency Fund"
+        - option "Well-being & Growth"
+        - option "Play & Enjoyment"
+        - option "Giving"
+    - table [ref=f1e1014]:
+      - rowgroup [ref=f1e1015]:
+        - row [ref=f1e1016]:
+          - cell [ref=f1e1017]:
+            - generic "Mark pending" [ref=f1e1018]:
+              - 'checkbox "Mark pending: Imported monthly total" [checked] [ref=f1e1019] [cursor=pointer]'
+          - cell "Aug 1" [ref=f1e1023]
+          - cell "Imported monthly total August26 - Budget Plan" [ref=f1e1024]:
+            - strong [ref=f1e1025]: Imported monthly total
+            - generic [ref=f1e1026]: August26 - Budget Plan
+          - cell [ref=f1e1027]
+          - cell "₦20,000" [ref=f1e1030]
+          - cell [ref=f1e1031]:
+            - button "Edit Imported monthly total" [ref=f1e1032] [cursor=pointer]
+            - button "Delete Imported monthly total" [ref=f1e1036] [cursor=pointer]
+        - row [ref=f1e1040]:
+          - cell [ref=f1e1041]:
+            - generic "Mark pending" [ref=f1e1042]:
+              - 'checkbox "Mark pending: Imported monthly total" [checked] [ref=f1e1043] [cursor=pointer]'
+          - cell "Aug 1" [ref=f1e1047]
+          - cell "Imported monthly total August26 - Budget Plan" [ref=f1e1048]:
+            - strong [ref=f1e1049]: Imported monthly total
+            - generic [ref=f1e1050]: August26 - Budget Plan
+          - cell [ref=f1e1051]
+          - cell "₦30,000" [ref=f1e1054]
+          - cell [ref=f1e1055]:
+            - button "Edit Imported monthly total" [ref=f1e1056] [cursor=pointer]
+            - button "Delete Imported monthly total" [ref=f1e1060] [cursor=pointer]
+        - row [ref=f1e1064]:
+          - cell [ref=f1e1065]:
+            - generic "Mark pending" [ref=f1e1066]:
+              - 'checkbox "Mark pending: Imported monthly total" [checked] [ref=f1e1067] [cursor=pointer]'
+          - cell "Aug 1" [ref=f1e1071]
+          - cell "Imported monthly total August26 - Budget Plan" [ref=f1e1072]:
+            - strong [ref=f1e1073]: Imported monthly total
+            - generic [ref=f1e1074]: August26 - Budget Plan
+          - cell [ref=f1e1075]
+          - cell "₦20,000" [ref=f1e1078]
+          - cell [ref=f1e1079]:
+            - button "Edit Imported monthly total" [ref=f1e1080] [cursor=pointer]
+            - button "Delete Imported monthly total" [ref=f1e1084] [cursor=pointer]
+        - row [ref=f1e1088]:
+          - cell [ref=f1e1089]:
+            - generic "Mark pending" [ref=f1e1090]:
+              - 'checkbox "Mark pending: Imported monthly total" [checked] [ref=f1e1091] [cursor=pointer]'
+          - cell "Aug 1" [ref=f1e1095]
+          - cell "Imported monthly total August26 - Budget Plan" [ref=f1e1096]:
+            - strong [ref=f1e1097]: Imported monthly total
+            - generic [ref=f1e1098]: August26 - Budget Plan
+          - cell [ref=f1e1099]
+          - cell "₦420,500" [ref=f1e1102]
+          - cell [ref=f1e1103]:
+            - button "Edit Imported monthly total" [ref=f1e1104] [cursor=pointer]
+            - button "Delete Imported monthly total" [ref=f1e1108] [cursor=pointer]
