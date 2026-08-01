@@ -1,0 +1,57 @@
+{
+  "version": 2,
+  "currency": "NGN",
+  "categories": [
+    {
+      "id": "essentials",
+      "name": "Essentials",
+      "description": "Rent, food, transport, utilities and basic bills",
+      "color": "#277a62"
+    },
+    {
+      "id": "freedom",
+      "name": "Financial Freedom",
+      "description": "Investments, retirement and long-term wealth",
+      "color": "#327fa8"
+    },
+    {
+      "id": "emergency",
+      "name": "Emergency Fund",
+      "description": "Safety buffer and unexpected costs",
+      "color": "#d6a33b"
+    },
+    {
+      "id": "growth",
+      "name": "Well-being & Growth",
+      "description": "Health, learning and personal development",
+      "color": "#7b6da8"
+    },
+    {
+      "id": "enjoyment",
+      "name": "Play & Enjoyment",
+      "description": "Travel, dining, hobbies and leisure",
+      "color": "#dc7b45"
+    },
+    {
+      "id": "giving",
+      "name": "Giving",
+      "description": "Gifts, charity and contributions",
+      "color": "#c75b69"
+    }
+  ],
+  "budgets": {
+    "2026-08": {
+      "income": 0,
+      "expectedIncome": 0,
+      "allocations": {
+        "essentials": 0,
+        "freedom": 0,
+        "emergency": 0,
+        "growth": 0,
+        "enjoyment": 0,
+        "giving": 0
+      }
+    }
+  },
+  "expenses": []
+}

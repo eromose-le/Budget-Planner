@@ -1,0 +1,76 @@
+- generic [ref=f1e9]:
+  - complementary [ref=f1e10]:
+    - generic [ref=f1e17]:
+      - strong [ref=f1e18]: Budget Desk
+      - generic [ref=f1e19]: Personal finance
+    - navigation "Primary navigation" [ref=f1e20]:
+      - button "Overview" [ref=f1e21] [cursor=pointer]
+      - button "Expenses 5" [ref=f1e28] [cursor=pointer]:
+        - generic [ref=f1e31]: Expenses
+        - generic [ref=f1e32]: "5"
+      - button "Budget plan" [ref=f1e33] [cursor=pointer]
+    - generic [ref=f1e36]:
+      - generic [ref=f1e37]: Data
+      - button "Export JSON" [ref=f1e38] [cursor=pointer]
+      - button "Import JSON" [ref=f1e42] [cursor=pointer]
+      - button "Restore mock data" [ref=f1e46] [cursor=pointer]
+    - generic [ref=f1e53]:
+      - strong [ref=f1e54]: Saved locally
+      - generic [ref=f1e55]: 52 expense records
+  - main [ref=f1e56]:
+    - generic [ref=f1e57]:
+      - generic [ref=f1e58]:
+        - generic [ref=f1e59]: Reporting month
+        - combobox "Reporting month" [ref=f1e61] [cursor=pointer]:
+          - option "August 2026" [selected]
+          - option "April 2026"
+          - option "March 2026"
+          - option "February 2026"
+          - option "January 2026"
+          - option "December 2025"
+          - option "November 2025"
+          - option "October 2025"
+          - option "September 2025"
+          - option "August 2025"
+          - option "July 2025"
+          - option "June 2025"
+          - option "May 2025"
+      - generic [ref=f1e62]:
+        - button "New month" [ref=f1e63] [cursor=pointer]
+        - button "Add expense" [ref=f1e67] [cursor=pointer]
+    - generic [ref=f1e70]:
+      - generic [ref=f1e288]:
+        - generic [ref=f1e289]:
+          - paragraph [ref=f1e290]: August 2026
+          - heading "Expense ledger" [level=1] [ref=f1e291]
+        - generic [ref=f1e292]: ₦495,500 paid
+      - generic [ref=f1e293]:
+        - textbox "Search expenses" [ref=f1e298]:
+          - /placeholder: Search items or methods
+        - generic "Expense status filter" [ref=f1e299]:
+          - button "All" [ref=f1e300] [cursor=pointer]
+          - button "Paid" [ref=f1e301] [cursor=pointer]
+          - button "Pending" [active] [ref=f1e302] [cursor=pointer]
+        - combobox "Filter by category" [ref=f1e304] [cursor=pointer]:
+          - option "All categories" [selected]
+          - option "Essentials"
+          - option "Financial Freedom"
+          - option "Emergency Fund"
+          - option "Well-being & Growth"
+          - option "Play & Enjoyment"
+          - option "Giving"
+      - generic [ref=f1e305]:
+        - table [ref=f1e306]:
+          - rowgroup [ref=f1e307]:
+            - row [ref=f1e308]:
+              - columnheader "Paid" [ref=f1e309]
+              - columnheader "Date" [ref=f1e310]
+              - columnheader "Item" [ref=f1e311]
+              - columnheader "Category" [ref=f1e312]
+              - columnheader "Method" [ref=f1e313]
+              - columnheader "Amount" [ref=f1e314]
+              - columnheader "Actions" [ref=f1e315]
+          - rowgroup
+        - generic [ref=f1e450]:
+          - paragraph [ref=f1e454]: No expenses match these filters.
+          - button "Clear filters" [ref=f1e455] [cursor=pointer]
